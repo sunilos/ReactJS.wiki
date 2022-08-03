@@ -29,3 +29,18 @@ NPM is part of Node.js installation. After you install Node.js, verify NPM insta
 You can develop React JS applications using simple text editors or you may use Visual Studio Code editor to develop React JS applications. It is easy to use.  It can be installed and used on Windows, macOS, and Linux.
 
 You can download it from https://code.visualstudio.com/.
+
+## Create a Project 
+
+Create a project using following command 
+
+1. npx create-react-app myapp
+
+Start the project 
+
+1. cd myapp
+1. npm start
+
+Create build of the project
+1. npm run build
+
