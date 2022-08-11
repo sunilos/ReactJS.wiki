@@ -48,14 +48,18 @@ Create build of the project
 
 ### React 17
 
-    '<script src="https://unpkg.com/react@17/umd/react.development.js" crossorigin></script>
-    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js" crossorigin></script>
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>'
+`<script src="https://unpkg.com/react@17/umd/react.development.js" crossorigin></script>`
+
+`<script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js" crossorigin></script>`
+
+`<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>`
 
 ### React 18
 
-    '<script src="https://unpkg.com/react@18umd/react.development.js" crossorigin></script>
-    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>'
+`<script src="https://unpkg.com/react@18umd/react.development.js" crossorigin></script>`
 
+`<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>`
+
+`<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>`
 
 
