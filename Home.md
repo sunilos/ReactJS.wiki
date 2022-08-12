@@ -36,12 +36,12 @@ Create a project using following command
 
 1. npx create-react-app myapp
 
-Start the project 
+> Start the project 
 
 1. cd myapp
 1. npm start
 
-Create build of the project
+> Create build of the project
 1. npm run build
 
 ## CDN Library
