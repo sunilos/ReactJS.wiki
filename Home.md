@@ -32,17 +32,49 @@ You can download it from https://code.visualstudio.com/.
 
 ## Create a Project 
 
-Create a project using following command 
+### Method 1: Create a project using the following command 
 
-1. npx create-react-app myapp
+```sh
+npx create-react-app myapp
+```
 
-> Start the project 
+#### Start the project 
 
-1. cd myapp
-1. npm start
+```sh
+cd myapp
+npm start
+```
+#### Create build of the project
 
-> Create build of the project
-1. npm run build
+```sh
+npm run build
+```
+
+### Method 2: Using Vite (Faster and Lightweight) 
+
+Vite is faster than CRA and is recommended for modern React projects.
+
+#### 👉 Run this command:
+```sh
+npm create vite@latest my-app --template react
+```
+
+#### 👉 Move into the project folder:
+```sh
+cd my-app
+```
+
+#### 👉 Install dependencies:
+```sh
+npm install
+```
+
+#### 👉 Start the server:
+```sh
+npm run dev
+```
+
+Your React project will run at [http://localhost:5173](http://localhost:5173) 🚀
 
 ## CDN Library
 
