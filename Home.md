@@ -3,26 +3,32 @@
 ## Install Node 
 
 You can download and install node JS from https://nodejs.org/. After installation, you can verify Node JS installation by opening command prompt and run the command:
-
-1. C:\test>  node –v 
-
+```sh
+C:\test>  node –v 
+```
 You can update a package using the following command:
-1. npm update <package name>
-
+```sh
+npm update <package name>
+```
 You can uninstall a package using the following command:
-1. npm uninstall <package name>
-
+```sh
+npm uninstall <package name>
+```
 ### Node Package Manager (NPM) 
 
 It is a command line tool to install, update or uninstallNode.js packages in your application. It is an online repository for open-source Node.js packages. Node community around the world creates useful modules and publishes them as packages in this repository.
 NPM is part of Node.js installation. After you install Node.js, verify NPM installation by writing the following command in the terminal or command prompt.
 
-1. C:\> npm -v 
+```sh
+C:\> npm -v 
+```
 
 ## Install react js modules 
-1.	npm install -g create-react-app
-1.	npm install -g react-router-dom
 
+```sh
+npm install -g create-react-app
+npm install -g react-router-dom
+```
 
 ## IDE Editor: Vidual Studio Code
 
